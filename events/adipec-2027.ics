@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NPPSD//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:adipec-2027@nppsd-lis02.netlify.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:ADIPEC 2027 - meet NPPSD (LIS-02)
+LOCATION:ADNEC Centre Abu Dhabi\, Abu Dhabi\, UAE
+DESCRIPTION:The world's largest energy exhibition. Positive Material Identification for refinery\, pipeline and subsea assets. Book a meeting: https://nppsd-lis02.netlify.app/contact-us/?event=ADIPEC%202027
+URL:https://nppsd-lis02.netlify.app/events/#adipec-2027
+END:VEVENT
+END:VCALENDAR

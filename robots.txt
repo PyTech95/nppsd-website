@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nppsd-lis02.netlify.app/sitemap.xml

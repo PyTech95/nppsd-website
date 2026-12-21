@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NPPSD//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:metec-2027@nppsd-lis02.netlify.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270626
+SUMMARY:GIFA + METEC 2027 - meet NPPSD (LIS-02)
+LOCATION:Messe Düsseldorf\, Düsseldorf\, Germany
+DESCRIPTION:The Bright World of Metals. Melt-shop and foundry QC: carbon in ferrous castings\, billets and bars in one second. Book a meeting: https://nppsd-lis02.netlify.app/contact-us/?event=GIFA%20%2B%20METEC%202027
+URL:https://nppsd-lis02.netlify.app/events/#metec-2027
+END:VEVENT
+END:VCALENDAR

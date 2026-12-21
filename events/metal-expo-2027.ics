@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NPPSD//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:metal-expo-2027@nppsd-lis02.netlify.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271113
+SUMMARY:Metal-Expo 2027 - meet NPPSD (LIS-02)
+LOCATION:VDNH, Moscow\, Moscow\, Russia
+DESCRIPTION:Russia's main metals fair. Meet our Moscow research team and CIS distribution partners. Book a meeting: https://nppsd-lis02.netlify.app/contact-us/?event=Metal-Expo%202027
+URL:https://nppsd-lis02.netlify.app/events/#metal-expo-2027
+END:VEVENT
+END:VCALENDAR

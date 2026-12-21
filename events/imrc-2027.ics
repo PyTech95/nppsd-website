@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NPPSD//Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:imrc-2027@nppsd-lis02.netlify.app
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270121
+SUMMARY:MRAI IMRC 2027 - meet NPPSD (LIS-02)
+LOCATION:Novotel Jaipur Convention Centre\, Jaipur\, India
+DESCRIPTION:MRAI's International Material Recycling Conference. One-second grade sorting for stainless\, alloy steel and aluminium scrap. Book a meeting: https://nppsd-lis02.netlify.app/contact-us/?event=MRAI%20IMRC%202027
+URL:https://nppsd-lis02.netlify.app/events/#imrc-2027
+END:VEVENT
+END:VCALENDAR
