@@ -433,3 +433,13 @@ button{font-family:var(--head)}
 .banner+.band-blue,.banner+.sec{margin-top:12px}
 .x-b--live .rep--x{right:18px;bottom:26px;width:min(56%,270px)}
 @media (max-width:640px){.x-b--live{min-height:580px}.x-b--live .rep--x{right:12px;bottom:14px;width:58%}.x-live__scr{width:58%}}
+
+/* client logos: original colours, clean transparent marks, balanced sizes (21 Dec) */
+.logos__track{align-items:center;gap:56px}
+.logos img,.x-trust .logos img{width:var(--w,110px);height:var(--h,60px);object-fit:contain;filter:none;opacity:1;mix-blend-mode:normal;transition:transform .3s}
+.logos img:hover{filter:none;opacity:1;transform:scale(1.06)}
+.x-trust .logos{padding:10px 0}
+@media (max-width:640px){
+  .logos__track{gap:38px}
+  .logos img,.x-trust .logos img{width:calc(var(--w,110px)*.78);height:calc(var(--h,60px)*.78)}
+}
