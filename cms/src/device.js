@@ -103,18 +103,16 @@ function reportHtml(cls = '') {
 </div>`;
 }
 
-// Hero overlay: the LIS-02 screen in sync with the hero video (times are seconds of hero-v5.mp4, a 20.03 s loop).
-// Pulses and track points are fractions of the video frame, measured from the blue contact glow in the clip.
+// Hero overlay: the LIS-02 screen in sync with the hero video (times are seconds of hero-v6.mp4, a 10.03 s loop:
+// Rajeev's drone-style Gemini clip, mirrored so the worker stands clear of the headline, and 18% closer).
+// Pulses are fractions of the video frame, measured from the blue contact glow in the clip.
 const HERO_TESTS = [
-  { show: 3.9, t0: 4.66, hide: 11.8, rec_at: 99, rep_at: 4.5, label: 'Test 1 / 2', saved: 'Printing the test report…' },
-  { show: 13.9, t0: 14.8, hide: 19.85, rec_at: 3.1, rep_at: 3.3, label: 'Test 2 / 2', saved: `Saved <b>${LIS_READ.rec}</b> · ${LIS_READ.pos}` },
+  { show: 3.6, t0: 4.5, hide: 9.9, rec_at: 3.2, rep_at: 3.6, label: 'Live test', saved: `Saved <b>${LIS_READ.rec}</b> · ${LIS_READ.pos}` },
 ];
 const HERO_MINI = ['Cr', 'Ni', 'Mo'];
-const HERO_TRACK = [[8.5, .390, .368], [8.75, .399, .422], [9.0, .431, .476], [9.25, .446, .476], [9.5, .459, .490],
-  [9.75, .474, .493], [10.0, .474, .501], [10.25, .476, .499], [10.5, .477, .505], [10.75, .480, .501], [11.0, .484, .510], [11.12, .482, .512]];
-const HERO_PULSES = [[4.62, 5.5, .569, .578, .560, .567, 0], [5.5, 6.25, .560, .567, .555, .570, 0], [6.25, 7.0, .555, .570, .560, .564, 0],
-  [7.0, 7.88, .560, .564, .570, .578, 0],
-  [14.75, 15.5, .559, .603, .532, .592, 1], [15.5, 16.75, .532, .592, .531, .586, 1], [16.75, 18.12, .531, .586, .540, .585, 1]];
+const HERO_TRACK = [];
+const HERO_PULSES = [[4.4, 5.25, .636, .686, .637, .69, 0], [5.25, 5.5, .637, .69, .615, .705, 0], [5.5, 6.1, .615, .705, .606, .711, 0],
+  [6.1, 6.75, .606, .711, .62, .69, 0], [6.75, 7.9, .62, .69, .599, .704, 0]];
 
 /** A LIBS-style emission spectrum: sharp atomic lines over a low continuum. */
 let _spec = null;
