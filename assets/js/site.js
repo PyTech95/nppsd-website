@@ -53,6 +53,24 @@
     tog && tog.addEventListener('click', function () { vid.paused ? vid.play() : vid.pause(); });
   }
 
+  /* hero: the clip is shown whole, at its normal size; a soft, live copy of it fills the edges */
+  (function () {
+    var m = d.querySelector('.x-hero .hero__media');
+    if (!m || !vid) return;
+    var c = d.createElement('canvas'), W = 48, H = 27, g, last = 0, on = true;
+    c.className = 'hero__amb'; c.width = W; c.height = H; c.setAttribute('aria-hidden', 'true');
+    m.insertBefore(c, m.firstChild); g = c.getContext('2d');
+    var po = new Image();
+    po.onload = function () { if (vid.readyState < 2) g.drawImage(po, 0, 0, W, H); };
+    po.src = vid.getAttribute('poster') || '';
+    function tick(ts) {
+      if (on && vid.readyState >= 2 && ts - last > 80) { last = ts; try { g.drawImage(vid, 0, 0, W, H); } catch (e) {} }
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (en) { on = en[0].isIntersecting; }).observe(m);
+  })();
+
   /* hero: live result overlay, driven by the video's own clock */
   (function () {
     var hud = d.querySelector('.hud'), hero = d.querySelector('.hero');
@@ -69,7 +87,9 @@
     var cur = -2, running = false, visible = true, op = [0.5, 0.5];
     function clamp(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
     function ease(x) { return 1 - Math.pow(1 - x, 3); }
+    var fit = 'cover';
     function readOP() {
+      fit = getComputedStyle(vid).objectFit;
       var o = getComputedStyle(vid).objectPosition.split(' ');
       op = [parseFloat(o[0]) / 100 || 0.5, isNaN(parseFloat(o[1])) ? 0.5 : parseFloat(o[1]) / 100];
     }
@@ -81,7 +101,7 @@
     function mapPt(nx, ny) {
       var hr = hero.getBoundingClientRect(), vr = vid.getBoundingClientRect();
       var vw = vid.videoWidth || 1920, vh = vid.videoHeight || 1080;
-      var s = Math.max(vr.width / vw, vr.height / vh), dw = vw * s, dh = vh * s;
+      var s = (fit === 'contain' ? Math.min : Math.max)(vr.width / vw, vr.height / vh), dw = vw * s, dh = vh * s;
       return [vr.left - hr.left + (vr.width - dw) * op[0] + nx * dw, vr.top - hr.top + (vr.height - dh) * op[1] + ny * dh];
     }
     function frame() {

@@ -199,3 +199,29 @@ main{padding-top:0!important}
 @media (prefers-reduced-motion:reduce){.fx__word span{transform:none;opacity:1;filter:none;animation:none!important}}
 /* hero clip plays at its normal framing: no zoom-in on load */
 .hero__media video,.is-loaded .hero__media video{transform:none;transition:none}
+
+/* hero clip at its normal framing (Rajeev, 22 Dec): the whole 16:9 frame is always visible, never cropped or zoomed.
+   Where the hero is not 16:9, a soft live copy of the clip (canvas from site.js) fills the edges. */
+.x-hero .hero__media{background:#0a1220;overflow:hidden}
+.x-hero .hero__media video{object-fit:contain!important;object-position:50% 50%!important;position:relative}
+.hero__amb{position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);filter:blur(34px) brightness(.62) saturate(1.15);transform:translateZ(0)}
+@media (max-width:900px){
+  /* phones and tablets: the clip sits as a full-width band right under the header, text and readings below it */
+  .x-hero .hero__media video{position:absolute;left:0;right:0;top:calc(var(--hdr) + var(--tb));width:100%;height:auto;aspect-ratio:16/9;object-fit:contain!important}
+  .x-hero .hero__shade{background:linear-gradient(0deg,rgba(3,9,20,.92) 0%,rgba(3,9,20,.7) 50%,rgba(3,9,20,.15) 100%)!important;top:calc(var(--hdr) + var(--tb) + 56.25vw - 40px)}
+  .x-hero.hero{height:auto!important;min-height:100svh!important}
+  .x-hero .hud{top:calc(var(--hdr) + var(--tb) + 56.25vw + 14px)!important}
+  .x-hero .hero__in{padding-top:calc(var(--hdr) + var(--tb) + 56.25vw + 196px)!important}
+}
+@media (max-width:640px){.x-hero .hero__toggle{top:calc(var(--hdr) + var(--tb) + 56.25vw - 50px)!important}}
+
+/* top contact line: no band behind it, text 10% larger, readable over any picture; it slides away once you scroll */
+.topbar,.hdr.is-solid .topbar,.hdr.is-light .topbar{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom:0!important;transition:opacity .3s,visibility .3s}
+.topbar__in{font-size:15px!important;text-shadow:0 1px 2px rgba(0,0,0,.55),0 0 12px rgba(0,0,0,.35)}
+.topbar__in svg{width:17.6px!important;height:17.6px!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+.topbar__hrs{font-size:14.3px!important;color:#e3edf8!important}
+@media (max-width:900px){.topbar__in{font-size:14.3px!important}}
+@media (max-width:420px){.topbar__in{font-size:13.75px!important}.topbar__in svg{width:15.4px!important;height:15.4px!important}}
+.hdr{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.hdr.is-solid{transform:translateY(calc(-1 * var(--tb)))}
+.hdr.is-solid .topbar{opacity:0;visibility:hidden}
