@@ -22,13 +22,15 @@ const PASSWORD = process.env.ADMIN_PASSWORD || '';
 const STORAGE = process.env.STORAGE || (process.env.GITHUB_TOKEN ? 'github' : 'local');
 const REPO = process.env.GITHUB_REPO || 'PyTech95/nppsd-website';
 const BRANCH = process.env.GITHUB_BRANCH || 'main';
-const gh = STORAGE === 'github' ? new GitHub({ token: process.env.GITHUB_TOKEN, repo: REPO, branch: BRANCH, apiUrl: process.env.GITHUB_API_URL }) : null;
+const gh = STORAGE === 'github' && process.env.GITHUB_TOKEN
+  ? new GitHub({ token: process.env.GITHUB_TOKEN, repo: REPO, branch: BRANCH, apiUrl: process.env.GITHUB_API_URL }) : null;
 
-if (!PASSWORD || PASSWORD.length < 8) {
-  console.error('Set ADMIN_PASSWORD (at least 8 characters) before starting the admin panel.');
-  process.exit(1);
-}
-const SECRET = crypto.createHash('sha256').update('nppsd-admin:' + (process.env.SESSION_SECRET || PASSWORD)).digest();
+// Settings still missing: the panel starts, but sign-in explains what to add.
+const SETUP = [];
+if (!PASSWORD || PASSWORD.length < 8) SETUP.push('ADMIN_PASSWORD (at least 8 characters)');
+if (STORAGE === 'github' && !process.env.GITHUB_TOKEN) SETUP.push('GITHUB_TOKEN');
+if (SETUP.length) console.warn('Admin panel not ready, missing: ' + SETUP.join(', '));
+const SECRET = crypto.createHash('sha256').update('nppsd-admin:' + (process.env.SESSION_SECRET || PASSWORD || crypto.randomBytes(16).toString('hex'))).digest();
 
 const app = express();
 app.set('trust proxy', 1);
@@ -110,6 +112,7 @@ const api = express.Router();
 api.use(express.json({ limit: '5mb' }));
 
 api.post('/login', (req, res) => {
+  if (SETUP.length) return res.status(503).json({ error: `The admin panel is not set up yet. Add ${SETUP.join(' and ')} under Environment in the hosting dashboard, then wait for the restart.` });
   const t = tooMany(req.ip);
   if (t.n >= 10) return res.status(429).json({ error: 'Too many attempts. Please wait 15 minutes.' });
   const given = Buffer.from(String((req.body && req.body.password) || ''));
@@ -242,6 +245,7 @@ api.get('/media', auth, async (req, res) => {
 });
 
 // ------------------------------------------------------------------ routes
+app.get('/healthz', (req, res) => res.type('text').send('ok'));
 app.use('/admin/api', api);
 app.get('/admin', (req, res, next) => (req.path === '/admin' && !req.originalUrl.startsWith('/admin/') ? res.redirect('/admin/') : next()));
 app.get('/admin/icons.js', (req, res) => res.type('js').send('window.ICONS=' + JSON.stringify(require('./util').PICK_ICONS) + ';'));
