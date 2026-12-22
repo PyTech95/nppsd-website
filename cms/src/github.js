@@ -3,13 +3,13 @@
 const crypto = require('crypto');
 
 class GitHub {
-  constructor({ token, repo, branch = 'main' }) {
+  constructor({ token, repo, branch = 'main', apiUrl = 'https://api.github.com' }) {
     if (!token || !repo) throw new Error('GITHUB_TOKEN and GITHUB_REPO are required for GitHub storage');
-    this.token = token; this.repo = repo; this.branch = branch;
+    this.token = token; this.repo = repo; this.branch = branch; this.base = apiUrl.replace(/\/$/, '');
   }
 
   async api(method, url, body) {
-    const res = await fetch(`https://api.github.com/repos/${this.repo}${url}`, {
+    const res = await fetch(`${this.base}/repos/${this.repo}${url}`, {
       method,
       headers: {
         Authorization: `Bearer ${this.token}`, Accept: 'application/vnd.github+json',

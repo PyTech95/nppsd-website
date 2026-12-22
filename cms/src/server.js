@@ -16,13 +16,13 @@ const { GitHub } = require('./github');
 
 const ROOT = path.resolve(process.env.SITE_ROOT || path.join(__dirname, '..', '..'));
 const CONTENT_DIR = path.join(__dirname, '..', 'content');
-const CONTENT_REPO_DIR = path.relative(ROOT, CONTENT_DIR).split(path.sep).join('/'); // e.g. "cms/content"
+const CONTENT_REPO_DIR = process.env.CONTENT_REPO_PATH || 'cms/content'; // where the content files live in the repository
 const PORT = Number(process.env.PORT) || 3000;
 const PASSWORD = process.env.ADMIN_PASSWORD || '';
 const STORAGE = process.env.STORAGE || (process.env.GITHUB_TOKEN ? 'github' : 'local');
 const REPO = process.env.GITHUB_REPO || 'PyTech95/nppsd-website';
 const BRANCH = process.env.GITHUB_BRANCH || 'main';
-const gh = STORAGE === 'github' ? new GitHub({ token: process.env.GITHUB_TOKEN, repo: REPO, branch: BRANCH }) : null;
+const gh = STORAGE === 'github' ? new GitHub({ token: process.env.GITHUB_TOKEN, repo: REPO, branch: BRANCH, apiUrl: process.env.GITHUB_API_URL }) : null;
 
 if (!PASSWORD || PASSWORD.length < 8) {
   console.error('Set ADMIN_PASSWORD (at least 8 characters) before starting the admin panel.');

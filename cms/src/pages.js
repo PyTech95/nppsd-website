@@ -552,7 +552,7 @@ function ics(C, e) {
   const desc = String(e.text).replace(/,/g, '\\,').replace(/;/g, '\\;');
   const host = S.siteUrl.replace(/^https?:\/\//, '').replace(/\/.*$/, '');
   return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//NPPSD//Events//EN', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
-    `UID:${evSlug(e)}@${host}`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
+    `UID:${evSlug(e)}@${host}`, `DTSTAMP:${a}T000000Z`,
     `DTSTART;VALUE=DATE:${a}`, `DTEND;VALUE=DATE:${b}`,
     `SUMMARY:${e.name} - meet NPPSD (LIS-02)`,
     `LOCATION:${e.venue}\\, ${e.city}\\, ${e.country}`,
