@@ -52,8 +52,9 @@
           { key: 'poster', label: 'Video still (shown while it loads)', type: 'image' },
           { key: 'showDeviceOverlay', label: 'Show the LIS-02 screen animation on the video', type: 'checkbox', help: 'The animation is timed to the current hero video. Switch it off if you change the video.' },
         ] },
-        { key: 'trust', label: 'Line above the client logos', type: 'group', inline: true, fields: [
-          { key: 'bold', label: 'Bold part', type: 'text' }, { key: 'text', label: 'Rest of the line', type: 'text' }] },
+        { key: 'trust', label: 'Client logos band', type: 'group', inline: true, fields: [
+          { key: 'eyebrow', label: 'Small label', type: 'text' },
+          { key: 'bold', label: 'Big number and word (e.g. 800+ users)', type: 'text' }, { key: 'text', label: 'Rest of the line', type: 'text' }] },
         heading('realTest', 'Real test videos (Press. Read. Report.)', [
           { key: 'text', label: 'Text', type: 'textarea' },
           { key: 'video', label: 'Main video (MP4)', type: 'video' },

@@ -225,3 +225,42 @@ main{padding-top:0!important}
 .hdr{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .hdr.is-solid{transform:translateY(calc(-1 * var(--tb)))}
 .hdr.is-solid .topbar{opacity:0;visibility:hidden}
+
+/* ===== client logos band (22 Dec, "modern and attractive"): lead block + two rows of white logo tiles drifting in opposite directions ===== */
+.x-trust{padding:34px 0 0!important}
+.x-trust__card{position:relative;overflow:hidden;display:grid;grid-template-columns:minmax(240px,300px) minmax(0,1fr);align-items:center;gap:34px;
+  padding:34px 0 34px 40px;border-radius:28px;background:radial-gradient(120% 140% at 0% 0%,#e9f2fd 0%,#f5f8fc 45%,#eef2f7 100%);
+  box-shadow:inset 0 0 0 1px rgba(16,40,72,.06)}
+.x-trust__card::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(29,104,184,.13) 1px,transparent 1.2px);background-size:18px 18px;
+  -webkit-mask-image:linear-gradient(90deg,#000,transparent 45%);mask-image:linear-gradient(90deg,#000,transparent 45%);pointer-events:none}
+.x-trust__lead{position:relative;z-index:1}
+.x-trust__eye{display:inline-flex;align-items:center;gap:8px;margin:0 0 14px;font-family:var(--head);font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.x-trust__eye i{width:7px;height:7px;border-radius:50%;background:#2f86e0;box-shadow:0 0 0 4px rgba(47,134,224,.18)}
+.x-trust .x-trust__t{text-align:left;margin:0;font-size:16px;line-height:1.5;color:#4a5868}
+.x-trust .x-trust__t b{display:block;font-family:var(--head);font-size:22px;font-weight:600;letter-spacing:-.02em;color:var(--ink);margin:0 0 6px}
+.x-trust__num{display:inline-block;font-size:62px;line-height:1;letter-spacing:-.05em;margin-right:4px;background:linear-gradient(120deg,#0f4f96 10%,#2f86e0 60%,#6ab8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.x-trust__rows{position:relative;z-index:1;display:flex;flex-direction:column;gap:14px;min-width:0}
+.x-trust .logos{padding:4px 0!important;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.x-trust .logos__track{gap:14px!important;animation:marquee 64s linear infinite}
+.x-trust .logos--b .logos__track{animation-duration:72s;animation-direction:reverse}
+.x-trust .logos:hover .logos__track{animation-play-state:paused}
+.lgt{flex:none;display:grid;place-items:center;width:164px;height:82px;border-radius:18px;background:#fff;box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 0 0 1px rgba(16,40,72,.07),0 10px 24px -16px rgba(10,34,68,.35);
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.lgt img{width:auto!important;height:auto!important;max-width:124px;max-height:50px;object-fit:contain;filter:none!important;opacity:1!important;mix-blend-mode:normal!important;transform:none!important}
+.lgt:hover{transform:translateY(-4px);box-shadow:0 0 0 1px rgba(47,134,224,.35),0 16px 30px -16px rgba(29,104,184,.45)}
+@media (max-width:900px){
+  .x-trust__card{grid-template-columns:1fr;gap:22px;padding:28px 0 26px;text-align:center}
+  .x-trust__card::before{-webkit-mask-image:linear-gradient(180deg,#000,transparent 60%);mask-image:linear-gradient(180deg,#000,transparent 60%)}
+  .x-trust__lead{padding:0 22px}
+  .x-trust .x-trust__t{text-align:center}
+  .x-trust__num{font-size:50px}
+  .lgt{width:132px;height:68px;border-radius:15px}
+  .lgt img{max-width:100px;max-height:40px}
+}
+@media (prefers-reduced-motion:reduce){.x-trust .logos__track{animation:none}}
+
+/* hero: the box has the clip's own 16:9 shape at full width, so nothing is cut and there is no side fill */
+@media (min-width:901px){
+  .x-hero.hero{height:auto!important;aspect-ratio:16/9;min-height:600px!important;max-height:none!important}
+}
+.x-trust + .x-sec{padding-top:clamp(48px,5.5vw,76px)}

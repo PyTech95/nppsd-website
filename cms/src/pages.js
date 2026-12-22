@@ -11,20 +11,28 @@ const page = (C, seo, p, cur, main, extra = '', tail = '') =>
   head(C.site, seo, p, extra) + header(C.site, cur) + main + tail + footer(C.site);
 
 // ---------------------------------------------------------------- shared bits
-function logoImgs(C, root) {
-  const one = [], dup = [];
+/** "800+ users" -> a big number plus the word. */
+function trustBold(b) {
+  const m = String(b || '').match(/^([\d.,]+\+?)\s*(.*)$/);
+  return m ? `<b><span class="x-trust__num">${esc(m[1])}</span> ${esc(m[2])}</b>` : `<b>${esc(b || '')}</b>`;
+}
+
+/** Client logos as white tiles in two rows that drift in opposite directions (home "trusted by" band). */
+function logoRows(C, root) {
+  const rows = [[], []];
   for (const l of (C.clients.logos || [])) {
     if (!l.image) continue;
     const sz = sizeOf(path.join(root, l.image)) || { w: 150, h: 60 };
     const r = sz.w / sz.h;
-    let h = Math.min(Math.sqrt(4800 / r), 62), w = h * r;
-    if (w > 150) { w = 150; h = w / r; }
+    let h = Math.min(Math.sqrt(3600 / r), 50), w = h * r;
+    if (w > 124) { w = 124; h = w / r; }
     w = Math.round(w); h = Math.round(h);
-    const tag = `src="${esc(l.image)}" loading="lazy" width="${w}" height="${h}" style="--w:${w}px;--h:${h}px"`;
-    one.push(`<img ${tag} alt="${esc(l.name)} logo">`);
-    dup.push(`<img ${tag} alt="" aria-hidden="true">`);
+    rows[rows[0].length > rows[1].length ? 1 : 0].push([l, w, h]);
   }
-  return [one.join(''), dup.join('')];
+  return rows.map((row, k) => {
+    const tile = ([l, w, h], hidden) => `<span class="lgt"><img src="${esc(l.image)}" loading="lazy" width="${w}" height="${h}" alt="${hidden ? '' : esc(l.name) + ' logo'}"${hidden ? ' aria-hidden="true"' : ''}></span>`;
+    return `<div class="logos logos--${k ? 'b' : 'a'}"><div class="logos__track">${row.map(x => tile(x)).join('')}${row.map(x => tile(x, 1)).join('')}</div></div>`;
+  }).join('\n    ');
 }
 
 /** width/height attributes for a local image, read from the file. */
@@ -83,7 +91,6 @@ function evCard(e, i) {
 // ================================================================== HOME
 function home(C, ctx) {
   const H = C.home, S = C.site, R = LIS_READ;
-  const [logos, dup] = logoImgs(C, ctx.root);
   const G = H.why.grades.list || [];
   const pills = G.map(g => `<span>${esc(g)}</span>`).join('');
   const half = Math.floor(G.length / 2);
@@ -139,8 +146,15 @@ function home(C, ctx) {
 </section>
 
 <section class="x-trust" aria-labelledby="trusted">
-  <p class="x-trust__t" id="trusted"><b>${esc(H.trust.bold)}</b> ${esc(H.trust.text)}</p>
-  <div class="logos" aria-label="Client logos"><div class="logos__track">${logos}${dup}</div></div>
+  <div class="x-wrap"><div class="x-trust__card">
+    <div class="x-trust__lead">
+      <p class="x-trust__eye"><i></i>${esc(H.trust.eyebrow || 'Trusted across industries')}</p>
+      <p class="x-trust__t" id="trusted">${trustBold(H.trust.bold)} <span>${esc(H.trust.text)}</span></p>
+    </div>
+    <div class="x-trust__rows" aria-label="Client logos">
+    ${logoRows(C, ctx.root)}
+    </div>
+  </div></div>
 </section>
 
 <section class="x-sec" id="real-test" aria-labelledby="rt-h">
