@@ -132,7 +132,7 @@ function footer(S) {
       ${cols}
       <div class="fx__demo"><h4>${esc(F.demoTitle)}</h4><p>${esc(F.demoText)}</p><a class="x-btn x-btn--white" href="/contact-us/">${esc(S.demoButton)}${ICON.ARR}</a><p class="fx__hrs">${esc(S.hours)}</p></div>
     </div>
-    <div class="fx__word" aria-hidden="true">${esc(S.brand)}</div>
+    <div class="fx__word" aria-hidden="true">${[...String(S.brand || '')].map((c, i) => `<span style="--i:${i}">${esc(c)}</span>`).join('')}</div>
     <div class="fx__bot">
       <span>© <span data-year>${new Date().getFullYear()}</span> ${esc(S.company)}</span>
       <span class="fx__certs">${certs}</span>

@@ -189,3 +189,11 @@ main{padding-top:0!important}
 @media (max-width:900px){.pt__cards{max-height:none!important}}
 .p-screen{background:radial-gradient(ellipse 70% 70% at 50% 40%,#e9f2fc,#dfe7f1)!important}.p-screen img{object-fit:contain!important;padding:26px;filter:drop-shadow(0 30px 40px rgba(11,20,36,.25))}
 #map{scroll-margin-top:140px}
+/* footer wordmark: letters rise out of the footer line one by one, then a light runs through the name */
+.fx__word{display:flex;justify-content:center;overflow:hidden;padding:.06em 0 .02em;color:inherit;-webkit-text-stroke:0;background:none}
+.fx__word span{display:inline-block;color:transparent;-webkit-text-stroke:1.2px rgba(124,196,255,.42);background:linear-gradient(180deg,rgba(124,196,255,.30),rgba(124,196,255,.04) 82%);-webkit-background-clip:text;background-clip:text;transform:translateY(108%);opacity:0;filter:blur(6px);translate:0 0;transition:translate .35s cubic-bezier(.2,.8,.2,1),background .35s}
+.fx__word.in span{animation:fxRise 1.15s cubic-bezier(.16,.84,.24,1) calc(var(--i)*.11s) both,fxGlow 7s ease-in-out calc(1.7s + var(--i)*.2s) infinite}
+.fx__word span:hover{translate:0 -5%;background-image:linear-gradient(180deg,#8fd0ff,#2f86e0 90%)}
+@keyframes fxRise{0%{transform:translateY(108%) rotate(4deg);opacity:0;filter:blur(6px)}60%{opacity:1}100%{transform:none;opacity:1;filter:blur(0)}}
+@keyframes fxGlow{0%,22%,100%{-webkit-text-stroke-color:rgba(124,196,255,.42);text-shadow:none}9%{-webkit-text-stroke-color:rgba(190,228,255,1);text-shadow:0 0 28px rgba(47,134,224,.55),0 0 2px rgba(160,215,255,.8)}}
+@media (prefers-reduced-motion:reduce){.fx__word span{transform:none;opacity:1;filter:none;animation:none!important}}

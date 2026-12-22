@@ -376,7 +376,7 @@
       });
     }, { passive: true });
   }
-  var rv = d.querySelectorAll('.rv, .rv-clip, .spot, .stat b');
+  var rv = d.querySelectorAll('.rv, .rv-clip, .spot, .stat b, .fx__word');
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) {
