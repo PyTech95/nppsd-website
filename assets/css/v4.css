@@ -207,13 +207,13 @@ main{padding-top:0!important}
 .hero__amb{position:absolute;inset:-60px;width:calc(100% + 120px);height:calc(100% + 120px);filter:blur(34px) brightness(.62) saturate(1.15);transform:translateZ(0)}
 @media (max-width:900px){
   /* phones and tablets: the clip sits as a full-width band right under the header, text and readings below it */
-  .x-hero .hero__media video{position:absolute;left:0;right:0;top:calc(var(--hdr) + var(--tb));width:100%;height:auto;aspect-ratio:16/9;object-fit:contain!important}
-  .x-hero .hero__shade{background:linear-gradient(0deg,rgba(3,9,20,.92) 0%,rgba(3,9,20,.7) 50%,rgba(3,9,20,.15) 100%)!important;top:calc(var(--hdr) + var(--tb) + 56.25vw - 40px)}
+  .x-hero .hero__media video{position:absolute;left:0;right:0;top:calc(var(--hdr) + var(--tb));width:100%;height:auto;aspect-ratio:20/9;object-fit:contain!important}
+  .x-hero .hero__shade{background:linear-gradient(0deg,rgba(3,9,20,.92) 0%,rgba(3,9,20,.7) 50%,rgba(3,9,20,.15) 100%)!important;top:calc(var(--hdr) + var(--tb) + 45vw - 40px)}
   .x-hero.hero{height:auto!important;min-height:100svh!important}
-  .x-hero .hud{top:calc(var(--hdr) + var(--tb) + 56.25vw + 14px)!important}
-  .x-hero .hero__in{padding-top:calc(var(--hdr) + var(--tb) + 56.25vw + 196px)!important}
+  .x-hero .hud{top:calc(var(--hdr) + var(--tb) + 45vw + 14px)!important}
+  .x-hero .hero__in{padding-top:calc(var(--hdr) + var(--tb) + 45vw + 196px)!important}
 }
-@media (max-width:640px){.x-hero .hero__toggle{top:calc(var(--hdr) + var(--tb) + 56.25vw - 50px)!important}}
+@media (max-width:640px){.x-hero .hero__toggle{top:calc(var(--hdr) + var(--tb) + 45vw - 50px)!important}}
 
 /* top contact line: no band behind it, text 10% larger, readable over any picture; it slides away once you scroll */
 .topbar,.hdr.is-solid .topbar,.hdr.is-light .topbar{background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;border-bottom:0!important;transition:opacity .3s,visibility .3s}
@@ -261,6 +261,23 @@ main{padding-top:0!important}
 
 /* hero: the box has the clip's own 16:9 shape at full width, so nothing is cut and there is no side fill */
 @media (min-width:901px){
-  .x-hero.hero{height:auto!important;aspect-ratio:16/9;min-height:600px!important;max-height:none!important}
+  .x-hero.hero{height:auto!important;aspect-ratio:20/9;min-height:560px!important;max-height:none!important}
 }
 .x-trust + .x-sec{padding-top:clamp(48px,5.5vw,76px)}
+
+/* Hero fits one laptop screen (22 Dec, Rajeev): the clip is 20:9 (top 20% cropped), so the hero is 20:9 at full width.
+   The overlay and the text shrink a little on shorter heroes so nothing spills past the bottom edge or under the
+   floating contact button; the play/mute button sits beside the overlay instead of under it. */
+@media (min-width:901px){
+  .x-hero.hero{min-height:600px!important;min-width:0!important;width:100%;--hudw:clamp(150px,calc(30vw - 250px),215px)}
+  .x-hero .hud{top:calc(var(--hdr) + var(--tb))!important;width:var(--hudw)}
+  .x-hero .hero__toggle{right:calc(clamp(24px,3vw,48px) + var(--hudw) + 14px)!important;bottom:24px!important}
+}
+@media (min-width:901px) and (max-width:1679px){
+  .x-hero .hero__box{font-size:clamp(36px,4.3vw,64px)}
+  .x-hero .hero__kicker{margin-bottom:14px}
+  .x-hero .hero__sub{margin-bottom:20px}
+  .x-hero .btns{margin-bottom:22px}
+}
+.hdr__nav a{white-space:nowrap}
+.x-hero .hero__box b{white-space:nowrap}
