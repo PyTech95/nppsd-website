@@ -197,3 +197,5 @@ main{padding-top:0!important}
 @keyframes fxRise{0%{transform:translateY(108%) rotate(4deg);opacity:0;filter:blur(6px)}60%{opacity:1}100%{transform:none;opacity:1;filter:blur(0)}}
 @keyframes fxGlow{0%,22%,100%{-webkit-text-stroke-color:rgba(124,196,255,.42);text-shadow:none}9%{-webkit-text-stroke-color:rgba(190,228,255,1);text-shadow:0 0 28px rgba(47,134,224,.55),0 0 2px rgba(160,215,255,.8)}}
 @media (prefers-reduced-motion:reduce){.fx__word span{transform:none;opacity:1;filter:none;animation:none!important}}
+/* hero clip plays at its normal framing: no zoom-in on load */
+.hero__media video,.is-loaded .hero__media video{transform:none;transition:none}

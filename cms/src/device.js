@@ -103,19 +103,18 @@ function reportHtml(cls = '') {
 </div>`;
 }
 
-// Hero overlay: the LIS-02 screen in sync with the hero video (times are seconds of hero.mp4, an 18.83 s loop).
+// Hero overlay: the LIS-02 screen in sync with the hero video (times are seconds of hero-v5.mp4, a 20.03 s loop).
+// Pulses and track points are fractions of the video frame, measured from the blue contact glow in the clip.
 const HERO_TESTS = [
-  { show: 0.45, t0: 1.0, hide: 12.4, rec_at: 99, rep_at: 5.2, label: 'Test 1 / 2', saved: 'Printing the test report…' },
-  { show: 12.95, t0: 13.6, hide: 18.1, rec_at: 3.0, rep_at: 3.2, label: 'Test 2 / 2', saved: `Saved <b>${LIS_READ.rec}</b> · ${LIS_READ.pos}` },
+  { show: 3.9, t0: 4.66, hide: 11.8, rec_at: 99, rep_at: 4.5, label: 'Test 1 / 2', saved: 'Printing the test report…' },
+  { show: 13.9, t0: 14.8, hide: 19.85, rec_at: 3.1, rep_at: 3.3, label: 'Test 2 / 2', saved: `Saved <b>${LIS_READ.rec}</b> · ${LIS_READ.pos}` },
 ];
 const HERO_MINI = ['Cr', 'Ni', 'Mo'];
-const HERO_TRACK = [[7.4, .311, .731], [7.6, .304, .746], [7.8, .296, .754], [8.0, .283, .750], [8.2, .275, .746],
-  [8.4, .267, .744], [8.6, .266, .750], [8.8, .266, .752], [9.0, .264, .757], [9.2, .261, .765],
-  [9.4, .260, .769], [9.6, .260, .769], [9.8, .259, .774], [10.0, .256, .778], [10.2, .254, .778],
-  [10.4, .252, .781], [10.6, .251, .789], [10.8, .256, .796], [11.0, .265, .781], [11.2, .274, .765],
-  [11.4, .284, .739], [11.6, .298, .720], [11.8, .322, .713], [11.9, .335, .709]];
-const HERO_PULSES = [[1.04, 1.92, .498, .688, .497, .704, 0], [2.83, 3.46, .493, .732, .488, .738, 0],
-  [13.46, 15.15, .476, .824, .483, .836, 1]];
+const HERO_TRACK = [[8.5, .390, .368], [8.75, .399, .422], [9.0, .431, .476], [9.25, .446, .476], [9.5, .459, .490],
+  [9.75, .474, .493], [10.0, .474, .501], [10.25, .476, .499], [10.5, .477, .505], [10.75, .480, .501], [11.0, .484, .510], [11.12, .482, .512]];
+const HERO_PULSES = [[4.62, 5.5, .569, .578, .560, .567, 0], [5.5, 6.25, .560, .567, .555, .570, 0], [6.25, 7.0, .555, .570, .560, .564, 0],
+  [7.0, 7.88, .560, .564, .570, .578, 0],
+  [14.75, 15.5, .559, .603, .532, .592, 1], [15.5, 16.75, .532, .592, .531, .586, 1], [16.75, 18.12, .531, .586, .540, .585, 1]];
 
 /** A LIBS-style emission spectrum: sharp atomic lines over a low continuum. */
 let _spec = null;

@@ -5,9 +5,9 @@
     "image": ""
   },
   "hero": {
-    "video": "/assets/video/hero.mp4",
-    "videoMobile": "/assets/video/hero-720.mp4",
-    "poster": "/assets/video/hero-poster.jpg",
+    "video": "/assets/video/hero-v5.mp4",
+    "videoMobile": "/assets/video/hero-v5-720.mp4",
+    "poster": "/assets/video/hero-v5-poster.jpg",
     "kicker": "Meet the LIS-02 · portable LIBS",
     "title": "The metal grade in your hand,",
     "titleBlue": "in one second.",
@@ -42,11 +42,11 @@
     "eyebrow": "Real device · real reading",
     "title": "Press. Read.",
     "titleLight": "Report.",
-    "text": "Our own LIS-02 on real metal: SUS303 stainless, CE 4.53, saved as record 20261221_2. Next to it, the same device on a certified Brammer BS 55H sample. Turn the sound on.",
-    "video": "/assets/video/lis02-real-test-auto.mp4",
-    "videoMobile": "/assets/video/lis02-real-test-auto-720.mp4",
-    "poster": "/assets/video/lis02-real-test-auto-poster.jpg",
-    "videoAlt": "The LIS-02 pressed on steel, its screen showing a SUS303 reading, then the printed test report",
+    "text": "Made for shutdown PMI on oil & gas piping. While the plant is down, check fabricated pipes, spools and welds from time to time and confirm each one is the grade on the drawing, so a pipe supplied as stainless (SS) is not ordinary steel. Below, our own LIS-02 on real metal (SUS303, CE 4.53, record 20261221_2) and on a certified BS 55H sample. Turn the sound on.",
+    "video": "/assets/video/lis02-real-test-oilgas.mp4",
+    "videoMobile": "/assets/video/lis02-real-test-oilgas-720.mp4",
+    "poster": "/assets/video/lis02-real-test-oilgas-poster.jpg",
+    "videoAlt": "The LIS-02 pressed on steel beside an oil and gas pipe rack, its screen showing a SUS303 reading, then the printed test report",
     "videoBadge": "Our LIS-02 · SUS303 reading",
     "footage": "/assets/video/lis02-real-footage.mp4",
     "footagePoster": "/assets/video/lis02-real-footage-poster.jpg",
@@ -56,7 +56,7 @@
     "steps": [
       {
         "title": "Press",
-        "text": "The blue nose cap goes on the metal. No sparks, no argon."
+        "text": "The blue nose cap goes on the pipe, flange or weld. No sparks, no argon."
       },
       {
         "title": "Read",
