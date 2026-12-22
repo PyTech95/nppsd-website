@@ -1,0 +1,21 @@
+{
+  "name": "nppsd-cms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NPPSD LIS-02 website: Node.js site builder and admin panel",
+  "type": "commonjs",
+  "main": "src/server.js",
+  "scripts": {
+    "build": "node src/cli-build.js",
+    "start": "node src/server.js",
+    "dev": "STORAGE=local node src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^2.0.2",
+    "sharp": "^0.34.5"
+  }
+}

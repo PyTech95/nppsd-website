@@ -1,0 +1,386 @@
+{
+  "seo": {
+    "title": "NPPSD | Portable LIBS Spectrometer LIS-02 — Argon-free Carbon Metal Analyzer",
+    "description": "The LIS-02 portable LIBS spectrometer by NPPSD delivers argon-free carbon detection and certified alloy identification in one second. 2 kg handheld, used in 38 territories.",
+    "image": ""
+  },
+  "hero": {
+    "video": "/assets/video/hero.mp4",
+    "videoMobile": "/assets/video/hero-720.mp4",
+    "poster": "/assets/video/hero-poster.jpg",
+    "kicker": "Meet the LIS-02 · portable LIBS",
+    "title": "The metal grade in your hand,",
+    "titleBlue": "in one second.",
+    "text": "Press it on the metal, read the chemistry, print a certified report. No argon, no lab.",
+    "button1": "Book a live demo",
+    "button2": "Explore the LIS-02",
+    "chips": [
+      {
+        "value": "1 s",
+        "label": "to a result"
+      },
+      {
+        "value": "2 kg",
+        "label": "handheld"
+      },
+      {
+        "value": "No argon",
+        "label": "for carbon"
+      },
+      {
+        "value": "38",
+        "label": "territories"
+      }
+    ],
+    "showDeviceOverlay": true
+  },
+  "trust": {
+    "bold": "800+ users",
+    "text": "in 38 territories test metal with the LIS-02"
+  },
+  "realTest": {
+    "eyebrow": "Real device · real reading",
+    "title": "Press. Read.",
+    "titleLight": "Report.",
+    "text": "Our own LIS-02 on real metal: SUS303 stainless, CE 4.53, saved as record 20261221_2. Next to it, the same device on a certified Brammer BS 55H sample. Turn the sound on.",
+    "video": "/assets/video/lis02-real-test-auto.mp4",
+    "videoMobile": "/assets/video/lis02-real-test-auto-720.mp4",
+    "poster": "/assets/video/lis02-real-test-auto-poster.jpg",
+    "videoAlt": "The LIS-02 pressed on steel, its screen showing a SUS303 reading, then the printed test report",
+    "videoBadge": "Our LIS-02 · SUS303 reading",
+    "footage": "/assets/video/lis02-real-footage.mp4",
+    "footagePoster": "/assets/video/lis02-real-footage-poster.jpg",
+    "footageAlt": "Real footage with sound: the LIS-02 testing a certified Brammer BS 55H reference sample, and the result compared with its certificate",
+    "footageCaption": "Real footage · certified BS 55H sample",
+    "soundHint": "Tap for sound",
+    "steps": [
+      {
+        "title": "Press",
+        "text": "The blue nose cap goes on the metal. No sparks, no argon."
+      },
+      {
+        "title": "Read",
+        "text": "Chemistry and grade fill the screen in one second."
+      },
+      {
+        "title": "Report",
+        "text": "The test report is ready to print or email, with a grade match."
+      }
+    ]
+  },
+  "why": {
+    "eyebrow": "Why the LIS-02",
+    "title": "A metal lab that fits",
+    "titleLight": "in one hand.",
+    "button": "Full specifications",
+    "wave": {
+      "eyebrow": "LIBS · laser-induced breakdown spectroscopy",
+      "title": "Carbon in steel.",
+      "titleLight": "Without argon.",
+      "text": "Handheld XRF can’t see carbon. The LIS-02 fires a LIBS pulse at a 50 µm spot and reads the light that comes back, in open air, on the part itself.",
+      "objects": [
+        {
+          "icon": "pipe",
+          "label": "Pipes & tubes"
+        },
+        {
+          "icon": "valve",
+          "label": "Valves & fittings"
+        },
+        {
+          "icon": "vessel",
+          "label": "Pressure vessels"
+        },
+        {
+          "icon": "turbine",
+          "label": "Turbine blades"
+        },
+        {
+          "icon": "gear",
+          "label": "Gear teeth"
+        },
+        {
+          "icon": "machine",
+          "label": "Machinery parts"
+        }
+      ]
+    },
+    "live": {
+      "eyebrow": "On the screen",
+      "title": "A real reading, live."
+    },
+    "time": {
+      "value": "1",
+      "unit": "s",
+      "bold": "Pulse to grade.",
+      "text": "Emission lines are matched against 1,200+ grades in one second."
+    },
+    "weight": {
+      "value": "2",
+      "unit": "kg",
+      "bold": "One-hand grip.",
+      "text": "Balanced for all-day use, with a glove-friendly 5″ touchscreen.",
+      "image": "/assets/v4/lis02-stand.webp",
+      "imageAlt": "The LIS-02 standing on its base"
+    },
+    "grades": {
+      "value": "1,200",
+      "unit": "+",
+      "bold": "Grades built in.",
+      "text": "Fe, Al, Ti, Ni, Zn and Cu bases, factory calibrated.",
+      "list": [
+        "SUS303",
+        "SS 316L",
+        "Duplex 2205",
+        "Inconel 718",
+        "Ti-6Al-4V",
+        "AA 6061",
+        "C45",
+        "42CrMo4",
+        "Hastelloy C276",
+        "CuZn37",
+        "EN8",
+        "P91",
+        "AISI 4140",
+        "Monel 400",
+        "Super Duplex 2507",
+        "SS 304",
+        "AA 7075",
+        "CW614N"
+      ]
+    },
+    "specs": [
+      {
+        "value": "50 µm",
+        "label": "LIBS spot, for wire and weld roots"
+      },
+      {
+        "value": "177–380 nm",
+        "label": "spectral range, carbon included"
+      },
+      {
+        "value": "Class 3B",
+        "label": "laser with contact interlock"
+      },
+      {
+        "value": "Wi-Fi · BT · USB-C",
+        "label": "plus a wireless report printer"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "In the field",
+    "title": "Any shape.",
+    "titleLight": "Any place.",
+    "link": "All sample types",
+    "items": [
+      {
+        "image": "/assets/field/studio.webp",
+        "alt": "LIS-02 measuring a steel plate",
+        "title": "Flat parts & plates",
+        "text": "Billets, plates and vessel shells"
+      },
+      {
+        "image": "/assets/field/tube.webp",
+        "alt": "LIS-02 nose on a square steel tube",
+        "title": "Tubes & profiles",
+        "text": "Edges, corners and weld roots"
+      },
+      {
+        "image": "/assets/field/rod.webp",
+        "alt": "LIS-02 measuring a thin rod",
+        "title": "Thin rods & wire",
+        "text": "Down to Ø 1.5 mm"
+      },
+      {
+        "image": "/assets/field/grip.webp",
+        "alt": "Operator holding the LIS-02",
+        "title": "Glove-friendly handle",
+        "text": "Grip it, press it, read it"
+      },
+      {
+        "image": "/assets/v4/field-sample.webp",
+        "alt": "LIS-02 measuring a round steel sample",
+        "title": "Round bars & castings",
+        "text": "Curved faces, no flattening"
+      }
+    ]
+  },
+  "compare": {
+    "eyebrow": "LIBS vs XRF",
+    "title": "Why LIBS",
+    "titleLight": "beats X‑ray.",
+    "text": "Handheld XRF cannot see carbon. The LIS-02 measures it in ambient air in one second, with no consumables and no radiation licence.",
+    "button": "See the LIS-02",
+    "colFeature": "Feature",
+    "colUs": "LIS-02 LIBS",
+    "colThem": "Handheld XRF",
+    "rows": [
+      {
+        "feature": "Carbon in steel",
+        "us": "Yes — argon-free",
+        "them": "Not possible"
+      },
+      {
+        "feature": "Measurement time",
+        "us": "1 second",
+        "them": "5 – 30 seconds"
+      },
+      {
+        "feature": "Consumables",
+        "us": "None",
+        "them": "None (but no light elements)"
+      },
+      {
+        "feature": "Radiation licensing",
+        "us": "Class 3B laser — no licence",
+        "them": "X-ray source licensing required"
+      },
+      {
+        "feature": "Thin wire / weld root",
+        "us": "50 µm spot",
+        "them": "Needs large flat window"
+      },
+      {
+        "feature": "Instrument weight",
+        "us": "2.0 kg",
+        "them": "1.5 – 2.5 kg"
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "Industries",
+    "title": "Built for metal",
+    "titleLight": "that matters.",
+    "link": "All applications"
+  },
+  "global": {
+    "eyebrow": "Global presence",
+    "title": "Made in India.",
+    "titleLight": "Trusted worldwide.",
+    "text": "Headquartered and manufactured in Noida, with research in Moscow and sales & service hubs in Dubai, Singapore, Düsseldorf and Johannesburg.",
+    "stats": [
+      {
+        "value": "70+",
+        "label": "Engineering staff",
+        "text": "LIBS spectroscopy & optics specialists"
+      },
+      {
+        "value": "800+",
+        "label": "Happy customers",
+        "text": "LIS units active across 38 territories"
+      },
+      {
+        "value": "20+",
+        "label": "Years of experience",
+        "text": "Proprietary baseline-correction algorithms"
+      },
+      {
+        "value": "2",
+        "label": "Manufacturing units",
+        "text": "ISO 9001 certified optical assembly"
+      }
+    ],
+    "hq": {
+      "title": "Noida Headquarter",
+      "line": "India · Design & manufacturing",
+      "city": "Noida",
+      "flag": "/assets/flags/in.svg",
+      "lon": 77.39,
+      "lat": 28.54
+    },
+    "hubs": [
+      {
+        "city": "Dubai",
+        "line": "UAE · Middle East hub",
+        "flag": "/assets/flags/ae.svg",
+        "lon": 55.27,
+        "lat": 25.2,
+        "side": "l"
+      },
+      {
+        "city": "Moscow",
+        "line": "Russia · Research",
+        "flag": "/assets/flags/ru.svg",
+        "lon": 37.62,
+        "lat": 55.75,
+        "side": "r"
+      },
+      {
+        "city": "Düsseldorf",
+        "line": "Germany · Europe hub",
+        "flag": "/assets/flags/de.svg",
+        "lon": 6.78,
+        "lat": 51.23,
+        "side": "l"
+      },
+      {
+        "city": "Johannesburg",
+        "line": "South Africa · Africa hub",
+        "flag": "/assets/flags/za.svg",
+        "lon": 28.05,
+        "lat": -26.2,
+        "side": "r"
+      },
+      {
+        "city": "Singapore",
+        "line": "Singapore · South-East Asia hub",
+        "flag": "/assets/flags/sg.svg",
+        "lon": 103.82,
+        "lat": 1.35,
+        "side": "r"
+      }
+    ]
+  },
+  "quotes": {
+    "eyebrow": "Clients",
+    "title": "What our",
+    "titleLight": "clients say.",
+    "items": [
+      {
+        "text": "We have been using LIS-02 regularly and are very happy with it. Detecting carbon without argon gas has made our job much easier while keeping results accurate.",
+        "name": "Mr. Yogesh Kumar",
+        "role": "SQA, JTEKT, India"
+      },
+      {
+        "text": "LIS-02 has simplified our day-to-day testing. Carbon detection without argon gas is very convenient and the accuracy of other elements is reliable.",
+        "name": "Mr. Rajiv Chatterjee",
+        "role": "QA, Liluah Workshop, Indian Railways"
+      },
+      {
+        "text": "I am genuinely satisfied with the LIS-02. It gives us confidence in carbon results without argon gas and maintains good accuracy across all elements.",
+        "name": "Mr. Alexey Sergeevich",
+        "role": "NDT Head, NPO Energo-Transsonic, Moscow"
+      }
+    ]
+  },
+  "events": {
+    "eyebrow": "Events 2027",
+    "title": "Meet us",
+    "titleLight": "on the show floor",
+    "link": "All events",
+    "count": 4
+  },
+  "cta": {
+    "eyebrow": "Free on-site demo",
+    "title": "See it read",
+    "titleLight": "your metal.",
+    "text": "Bring your hardest samples. We’ll show you the carbon, in one second, at your plant or on a live video call.",
+    "button": "Book a live demo",
+    "callLabel": "Call",
+    "certs": [
+      "ISO 9001:2015",
+      "CE",
+      "IEC 60825-1",
+      "ASTM E1476",
+      "API RP 578"
+    ],
+    "miiTitle": "Make in India",
+    "miiText": "Designed, assembled and calibrated at our Noida plant",
+    "miiPoints": [
+      "In-house optics & assembly",
+      "Factory calibration on certified standards",
+      "Service & spares from India"
+    ]
+  }
+}

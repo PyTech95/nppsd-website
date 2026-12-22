@@ -1,0 +1,100 @@
+{
+  "seo": {
+    "title": "News & Events | NPPSD — LIS-02 Portable LIBS Spectrometer",
+    "description": "Press releases, exhibition schedule and technical notes from NPPSD's global team.",
+    "image": ""
+  },
+  "banner": {
+    "crumb": "News",
+    "title": "Newsroom",
+    "titleBox": "news & events",
+    "text": "Press releases, exhibition schedule and technical notes from NPPSD's global team.",
+    "image": ""
+  },
+  "filters": [
+    {
+      "key": "press",
+      "label": "Press release"
+    },
+    {
+      "key": "event",
+      "label": "Event"
+    },
+    {
+      "key": "tech",
+      "label": "Technical note"
+    },
+    {
+      "key": "corporate",
+      "label": "Corporate"
+    }
+  ],
+  "items": [
+    {
+      "type": "corporate",
+      "kind": "Press release",
+      "date": "18 Jun 2025",
+      "title": "NPPSD surpasses 800 LIS-02 installations worldwide",
+      "text": "Milestone reflects accelerating adoption of argon-free carbon analysis across oil & gas and steel sectors.",
+      "tag": "Corporate",
+      "image": "/assets/v4/news-measure.webp",
+      "flag": "",
+      "fit": "cover"
+    },
+    {
+      "type": "event",
+      "kind": "Event",
+      "date": "09 Sept 2025",
+      "title": "Meet NPPSD at Schweissen & Schneiden 2025, Essen",
+      "text": "Live weld-joint PMI demonstrations at Hall 5, Stand C21. Book a slot with our applications engineers.",
+      "tag": "Exhibition",
+      "image": "",
+      "flag": "/assets/flags/de.svg",
+      "fit": "cover"
+    },
+    {
+      "type": "tech",
+      "kind": "Technical note",
+      "date": "02 May 2025",
+      "title": "Carbon equivalent verification for hydrogen-service pipelines",
+      "text": "How on-site CE measurement with the LIS-02 supports weldability assessment to API RP 578.",
+      "tag": "Application",
+      "image": "/assets/v4/news-record.webp",
+      "flag": "",
+      "fit": "cover"
+    },
+    {
+      "type": "event",
+      "kind": "Event",
+      "date": "04 Nov 2025",
+      "title": "ADIPEC 2025, Abu Dhabi — Hall 8",
+      "text": "PMI demonstrations for refinery, pipeline and offshore teams.",
+      "tag": "Exhibition",
+      "image": "",
+      "flag": "/assets/flags/ae.svg",
+      "fit": "cover"
+    },
+    {
+      "type": "press",
+      "kind": "Press release",
+      "date": "12 Mar 2025",
+      "title": "LIS Connect 2.0 adds enterprise cloud sync and audit trails",
+      "text": "New release delivers 21 CFR Part 11-style electronic records for inspection programmes.",
+      "tag": "Product",
+      "image": "/assets/product/Lis-screen-image-1.webp",
+      "flag": "",
+      "fit": "contain"
+    },
+    {
+      "type": "corporate",
+      "kind": "Corporate",
+      "date": "20 Jan 2025",
+      "title": "ISO 9001:2015 recertification completed for Noida facility",
+      "text": "Third-party audit confirms continued compliance of optical assembly and calibration processes.",
+      "tag": "Quality",
+      "image": "/assets/v4/news-cert.webp",
+      "flag": "",
+      "fit": "cover"
+    }
+  ]
+}

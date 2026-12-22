@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//NPPSD//Events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:steelfab-2027@nppsd-lis02.netlify.app
-DTSTAMP:20261219T000000Z
+UID:steelfab-2027@nppsd-lis02.onrender.com
+DTSTAMP:20261222T095852Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270115
 SUMMARY:SteelFab 2027 - meet NPPSD (LIS-02)
 LOCATION:Expo Centre Sharjah\, Sharjah\, UAE
-DESCRIPTION:The Middle East's largest metalworking and fabrication show. Argon-free carbon checks on structural steel\, pipe and plate. Book a meeting: https://nppsd-lis02.netlify.app/contact-us/?event=SteelFab%202027
-URL:https://nppsd-lis02.netlify.app/events/#steelfab-2027
+DESCRIPTION:The Middle East's largest metalworking and fabrication show. Argon-free carbon checks on structural steel\, pipe and plate. Book a meeting: https://nppsd-lis02.onrender.com/contact-us/?event=SteelFab%202027
+URL:https://nppsd-lis02.onrender.com/events/#steelfab-2027
 END:VEVENT
 END:VCALENDAR

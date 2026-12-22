@@ -3,13 +3,13 @@ VERSION:2.0
 PRODID:-//NPPSD//Events//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:manufacturing-indaba-2027@nppsd-lis02.netlify.app
-DTSTAMP:20261219T000000Z
+UID:manufacturing-indaba-2027@nppsd-lis02.onrender.com
+DTSTAMP:20261222T095852Z
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270715
 SUMMARY:Manufacturing Indaba 2027 - meet NPPSD (LIS-02)
 LOCATION:Sandton Convention Centre\, Johannesburg\, South Africa
-DESCRIPTION:Africa's leading manufacturing event. Incoming-material checks and PMI for plants across the region. Book a meeting: https://nppsd-lis02.netlify.app/contact-us/?event=Manufacturing%20Indaba%202027
-URL:https://nppsd-lis02.netlify.app/events/#manufacturing-indaba-2027
+DESCRIPTION:Africa's leading manufacturing event. Incoming-material checks and PMI for plants across the region. Book a meeting: https://nppsd-lis02.onrender.com/contact-us/?event=Manufacturing%20Indaba%202027
+URL:https://nppsd-lis02.onrender.com/events/#manufacturing-indaba-2027
 END:VEVENT
 END:VCALENDAR

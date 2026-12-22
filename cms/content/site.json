@@ -1,0 +1,139 @@
+{
+  "siteUrl": "https://nppsd-lis02.onrender.com",
+  "brand": "NPPSD",
+  "company": "NPP Strukturnaya Diagnostika Pvt. Ltd.",
+  "phone": "+91 9289924641",
+  "email": "sales@nppsd.co.in",
+  "hours": "Mon – Sat · 09:30 – 18:30 IST",
+  "addressShort": "G-32, Sector-3, Noida",
+  "addressFull": "G-32, Block-G, Sector-3, Noida, Uttar Pradesh 201301, India",
+  "address": {
+    "street": "G-32, Block-G, Sector-3",
+    "city": "Noida",
+    "region": "Uttar Pradesh",
+    "postcode": "201301",
+    "country": "IN"
+  },
+  "mapQuery": "G-32, Sector 3, Noida, Uttar Pradesh 201301",
+  "social": {
+    "youtube": "https://www.youtube.com/@NPPSDINDIA",
+    "facebook": "https://www.facebook.com/nppsd99/",
+    "instagram": "https://www.instagram.com/nppsd99/",
+    "linkedin": ""
+  },
+  "demoButton": "Book a live demo",
+  "nav": [
+    {
+      "label": "LIS-02 Spectrometer",
+      "url": "/portable-libs-spectrometer/"
+    },
+    {
+      "label": "Applications",
+      "url": "/applications/"
+    },
+    {
+      "label": "About us",
+      "url": "/about-us/"
+    },
+    {
+      "label": "Channel partners",
+      "url": "/channel-partners/"
+    },
+    {
+      "label": "News",
+      "url": "/news/"
+    },
+    {
+      "label": "Events",
+      "url": "/events/"
+    },
+    {
+      "label": "Downloads",
+      "url": "/download/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact-us/"
+    }
+  ],
+  "certs": [
+    "ISO 9001:2015",
+    "CE",
+    "IEC 60825-1",
+    "ASTM E1476"
+  ],
+  "footer": {
+    "blurb": "Handheld LIBS spectrometers that read carbon and 1,200+ grades in one second. Designed, assembled and calibrated in Noida, India.",
+    "madeIn": "Proudly manufactured in India",
+    "callLabel": "Call sales",
+    "mailLabel": "Write to us",
+    "visitLabel": "Visit the plant",
+    "demoTitle": "See it on your metal",
+    "demoText": "Free demo at your plant or on a live video call.",
+    "columns": [
+      {
+        "title": "Product",
+        "links": [
+          {
+            "label": "LIS-02 spectrometer",
+            "url": "/portable-libs-spectrometer/"
+          },
+          {
+            "label": "Specifications",
+            "url": "/portable-libs-spectrometer/#specs"
+          },
+          {
+            "label": "Delivery package",
+            "url": "/portable-libs-spectrometer/#package"
+          },
+          {
+            "label": "Downloads",
+            "url": "/download/"
+          }
+        ]
+      },
+      {
+        "title": "Industries",
+        "links": [
+          {
+            "label": "Steel & iron",
+            "url": "/applications/#steel"
+          },
+          {
+            "label": "Oil & gas",
+            "url": "/applications/#oil-gas"
+          },
+          {
+            "label": "Automotive",
+            "url": "/applications/#automotive"
+          },
+          {
+            "label": "Aerospace",
+            "url": "/applications/#aerospace"
+          }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "About NPPSD",
+            "url": "/about-us/"
+          },
+          {
+            "label": "Channel partners",
+            "url": "/channel-partners/"
+          },
+          {
+            "label": "News",
+            "url": "/news/"
+          },
+          {
+            "label": "Events",
+            "url": "/events/"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "seo": {
+    "title": "Download Center — LIS-02 Brochure, Datasheet & Certificates | NPPSD",
+    "description": "Download the LIS-02 brochure, technical datasheet, grade library and ISO / CE certificates.",
+    "image": ""
+  },
+  "banner": {
+    "crumb": "Downloads",
+    "title": "Download",
+    "titleBox": "center",
+    "text": "Browse and request product brochures, guides and support documents with one click.",
+    "image": ""
+  },
+  "requestButton": "Request by email",
+  "downloadButton": "Download",
+  "items": [
+    {
+      "status": "Available",
+      "kind": "PDF document · 4.2 MB",
+      "title": "LIS-02 product brochure",
+      "text": "Overview, key advantages, applications and metal-base coverage.",
+      "file": ""
+    },
+    {
+      "status": "Available",
+      "kind": "PDF document · 1.8 MB",
+      "title": "Technical datasheet",
+      "text": "Full engineering specifications, spectral window and detection ranges.",
+      "file": ""
+    },
+    {
+      "status": "On request",
+      "kind": "PDF document · 9.6 MB",
+      "title": "Operator manual",
+      "text": "Set-up, calibration routines, safety interlocks and maintenance.",
+      "file": ""
+    },
+    {
+      "status": "On request",
+      "kind": "Application · Android / iOS",
+      "title": "LIS Connect mobile app",
+      "text": "Sync results, export ASTM certificates and manage grade libraries.",
+      "file": ""
+    },
+    {
+      "status": "Available",
+      "kind": "Spreadsheet · 2.1 MB",
+      "title": "Grade library (ASTM / GOST / EN)",
+      "text": "Reference composition ranges for 1,200+ alloy grades.",
+      "file": ""
+    },
+    {
+      "status": "Available",
+      "kind": "PDF document · 0.9 MB",
+      "title": "ISO 9001:2015 & CE certificates",
+      "text": "Quality management and conformity certificates for the LIS-02.",
+      "file": ""
+    }
+  ],
+  "cta": {
+    "title": "Need a calibration certificate",
+    "titleLight": "or custom grade library?",
+    "text": "Our applications team prepares documentation for tenders and audits within 48 hours.",
+    "b1": {
+      "label": "Email sales@nppsd.co.in",
+      "url": "mailto:sales@nppsd.co.in"
+    },
+    "b2": {
+      "label": "Contact us",
+      "url": "/contact-us/"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "seo": {
+    "title": "About NPPSD — Portable LIBS Spectrometer Manufacturer, Noida",
+    "description": "NPPSD India designs and manufactures the LIS-02 portable LIBS spectrometer in Noida, backed by NPPSD Russia's 20+ years of laser physics. 800+ users in 38 territories.",
+    "image": "/assets/v4/bn-about.webp"
+  },
+  "banner": {
+    "crumb": "About us",
+    "title": "Bridging science,",
+    "titleBox": "industry & performance",
+    "text": "Russian scientific depth, Indian manufacturing: NPPSD builds handheld LIBS spectrometers for the metal industries.",
+    "image": "/assets/v4/bn-about.webp"
+  },
+  "story": {
+    "eyebrow": "Our story",
+    "title": "Research-driven",
+    "titleLight": "innovation",
+    "lead": "NPPSD India is the subsidiary of NPPSD Russia, a pioneer in advanced laser spectrometer technology. From our manufacturing unit in Noida we design, build and support the LIS-02 for customers worldwide.",
+    "paragraphs": [
+      "The core technology was developed by Russian scientists and engineers with deep expertise in laser physics and spectroscopy, under the guidance of Dr. Karkin Ilya Nikolaevich. Their research shaped a robust, portable and high-accuracy analyser trusted across industries.",
+      "With NPPSD India, this proven technology reaches global markets with local expertise, faster access and a strong commitment to customer success, across metallurgy, manufacturing, oil & gas, recycling, automotive, aerospace and steel."
+    ]
+  },
+  "mission": {
+    "title": "Mission",
+    "titleLight": "& vision",
+    "missionLabel": "Mission",
+    "mission": "To lead globally with advanced, innovative LIBS spectrometers, bridging science, industry and performance.",
+    "visionLabel": "Vision",
+    "vision": "A world where every metal component can be verified on-site, in one second, with zero consumables.",
+    "youtube": "https://www.youtube.com/watch?v=lfyqTQHSbNA",
+    "videoTitle": "NPPSD: the LIS-02 at work"
+  },
+  "founder": {
+    "eyebrow": "Founder & Chief Scientist",
+    "name": "Dr. Karkin",
+    "nameLight": "Ilya Nikolaevich",
+    "initials": "KI",
+    "photo": "",
+    "text": "A laser physicist with two decades in optical emission spectroscopy, Dr. Karkin leads the scientific programme behind the LIS series, including the argon-free carbon method at the heart of the LIS-02."
+  },
+  "whys": {
+    "eyebrow": "Why choose NPPSD",
+    "title": "Eight reasons",
+    "titleLight": "customers stay with us",
+    "items": [
+      {
+        "title": "Industry-leading LIBS expertise",
+        "text": "A skilled engineering and technical team builds precision handheld LIBS spectrometers for consistent performance and long-term reliability."
+      },
+      {
+        "title": "Custom-built for your needs",
+        "text": "Depending on your requirements, we tailor LIBS solutions to specific applications and industries."
+      },
+      {
+        "title": "Proprietary technology",
+        "text": "Argon-free carbon detection designed for accuracy, efficiency and long service life."
+      },
+      {
+        "title": "Strict quality control",
+        "text": "From design to final assembly, every unit goes through rigorous checks against international standards."
+      },
+      {
+        "title": "End-to-end service",
+        "text": "Installation, commissioning, operator training, maintenance and quick-response after-sales support."
+      },
+      {
+        "title": "Proven track record",
+        "text": "20+ years in laser physics and 800+ satisfied LIS-02 users, a base that grows every day."
+      },
+      {
+        "title": "Near-zero running cost",
+        "text": "No argon gas and no consumables, so the LIS-02 pays back fast."
+      },
+      {
+        "title": "On-time delivery",
+        "text": "Streamlined production and logistics, with clear communication at every stage."
+      }
+    ]
+  },
+  "milestones": {
+    "eyebrow": "Milestones",
+    "title": "Two decades",
+    "titleLight": "of LIBS research",
+    "items": [
+      {
+        "year": "2004",
+        "title": "Research begins",
+        "text": "Foundational work on laser-induced breakdown spectroscopy for ferrous alloys."
+      },
+      {
+        "year": "2011",
+        "title": "First LIS analyser",
+        "text": "Launch of the first-generation portable LIBS instrument for pipeline PMI."
+      },
+      {
+        "year": "2017",
+        "title": "Argon-free carbon",
+        "text": "Breakthrough deep-UV optics enable carbon measurement without inert purge gas."
+      },
+      {
+        "year": "2020",
+        "title": "LIS-02 launched",
+        "text": "2 kg handheld analyser with 1-second results and six base calibrations."
+      },
+      {
+        "year": "2022",
+        "title": "India hub",
+        "text": "Production unit opened in Noida to serve global markets."
+      },
+      {
+        "year": "2025",
+        "title": "800+ installations",
+        "text": "LIS-02 deployed across 38 industrial territories."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Want to partner",
+    "titleLight": "with NPPSD?",
+    "text": "Meet our channel partners, or apply to represent the LIS-02 in your country.",
+    "b1": {
+      "label": "Channel partners",
+      "url": "/channel-partners/"
+    },
+    "b2": {
+      "label": "Contact us",
+      "url": "/contact-us/"
+    }
+  }
+}

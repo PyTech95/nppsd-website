@@ -1,0 +1,115 @@
+{
+  "seo": {
+    "title": "Applications — Aerospace, Automotive, Oil & Gas, Steel | NPPSD LIS-02",
+    "description": "From jet-turbine blades to trunk pipelines, the LIS-02 portable LIBS spectrometer verifies alloy chemistry on-site in one second, with zero consumables.",
+    "image": "/assets/v4/sec-aero.webp"
+  },
+  "banner": {
+    "crumb": "Applications",
+    "title": "Engineered for",
+    "titleBox": "high-consequence QA",
+    "text": "From jet-turbine blades to trunk pipelines, the LIS-02 verifies alloy chemistry on-site — in one second, with zero consumables.",
+    "image": "/assets/v4/bn-waves.webp"
+  },
+  "industries": [
+    {
+      "slug": "aerospace",
+      "name": "Aerospace",
+      "text": "Critical alloy verification for turbine blades, titanium Grade 5 components and high-nickel heat exchangers.",
+      "bullets": [
+        "Inconel 718 / 625 validation",
+        "Ti-6Al-4V titanium sorting",
+        "Incoming material certification"
+      ],
+      "image": "/assets/v4/sec-aero.webp",
+      "homeImage": "/assets/industry/aerospace-industries12.webp",
+      "homeText": "Titanium and nickel alloys, checked right at the hangar."
+    },
+    {
+      "slug": "automotive",
+      "name": "Automotive",
+      "text": "Inspect lightweight aluminium extrusions, battery-tray castings and high-strength stamping steels.",
+      "bullets": [
+        "6xxx & 7xxx series alloy grades",
+        "Low-carbon stamped blanks",
+        "Forging & crankshaft alloy QA"
+      ],
+      "image": "/assets/v4/sec-auto.webp",
+      "homeImage": "/assets/industry/automative-industries.webp",
+      "homeText": "Aluminium and steel grades confirmed on the line."
+    },
+    {
+      "slug": "oil-gas",
+      "name": "Oil & gas",
+      "text": "On-site Positive Material Identification for refinery flare lines, subsea manifolds and hydrogen service piping.",
+      "bullets": [
+        "Duplex 2205 / Super Duplex",
+        "Carbon equivalent for weldability",
+        "API 578 PMI programmes"
+      ],
+      "image": "/assets/v4/sec-oilgas.webp",
+      "homeImage": "/assets/industry/oil-and-gas-industries12.webp",
+      "homeText": "PMI for pipes, flanges and valves, in the field."
+    },
+    {
+      "slug": "steel",
+      "name": "Steel & iron",
+      "text": "Rapid sorting of mixed scrap, EAF feed-charge validation and ladle metallurgy analysis.",
+      "bullets": [
+        "1-second 304 vs 316 separation",
+        "Tramp element detection (Cu, Sn)",
+        "Billet & rebar melt analysis"
+      ],
+      "image": "/assets/v4/sec-steel.webp",
+      "homeImage": "/assets/industry/steel-and-iron-industriesasqwer34.webp",
+      "homeText": "From melt shop to rebar, sorted in a second."
+    }
+  ],
+  "sectorWord": "industries",
+  "sectorButton": "Discuss your use-case",
+  "samples": {
+    "eyebrow": "Any object geometry · zero surface preparation",
+    "title": "Flexible",
+    "titleLight": "LIBS targeting",
+    "text": "Unlike XRF instruments that need large planar windows, the LIS-02's microscopic LIBS aperture measures curved geometry, thin wires and narrow weld roots with ease.",
+    "items": [
+      {
+        "icon": "pin",
+        "title": "Circular pin",
+        "spec": "Ø ≥ 1.5 mm",
+        "text": "Directly verify rods, fasteners, cylindrical shafts and bolt heads without flattening or destructive grinding."
+      },
+      {
+        "icon": "wire",
+        "title": "Thin wire",
+        "spec": "50 µm LIBS spot",
+        "text": "Focus the LIBS pulse directly on filament cross-sections, wire coils and micro-alloy solder ribbon."
+      },
+      {
+        "icon": "weld",
+        "title": "Weld joint",
+        "spec": "0.5 mm profiling step",
+        "text": "Differentiate filler metal from base metal along heat-affected zones in high-pressure pipelines."
+      },
+      {
+        "icon": "flat",
+        "title": "Flat part",
+        "spec": "> 600 scans / shift",
+        "text": "Instant point-and-shoot scanning of cast billets, plates, structural beams and vessel shells."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to upgrade",
+    "titleLight": "your inspection?",
+    "text": "Request an on-site demonstration at your plant or laboratory.",
+    "b1": {
+      "label": "Book plant demo",
+      "url": "/contact-us/"
+    },
+    "b2": {
+      "label": "Email our sales team",
+      "url": "mailto:sales@nppsd.co.in"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "seo": {
+    "title": "Contact NPPSD — Request a Quote for the LIS-02 LIBS Spectrometer",
+    "description": "Request a quotation, book an on-site demonstration or ask NPPSD's applications team a technical question. Noida, India · +91 9289924641.",
+    "image": ""
+  },
+  "banner": {
+    "crumb": "Contact us",
+    "title": "Let's discuss",
+    "titleBox": "your metal analysis",
+    "text": "Request a quotation, book an on-site demonstration or ask our applications team a technical question.",
+    "image": "/assets/v4/bn-contact.webp"
+  },
+  "form": {
+    "eyebrow": "Enquiry form",
+    "title": "Tell us about",
+    "titleLight": "your application",
+    "thanks": "Thank you — your enquiry has been sent.",
+    "thanksText": "Our team will get back to you within 24 hours.",
+    "industries": [
+      "Aerospace",
+      "Automotive",
+      "Oil & Gas",
+      "Steel & Iron",
+      "Other"
+    ],
+    "consent": "By submitting you agree to be contacted by NPPSD regarding your enquiry.",
+    "button": "Send enquiry"
+  },
+  "info": {
+    "title": "NPPSD head office",
+    "callLabel": "Call us",
+    "mailLabel": "Email",
+    "addressLabel": "Head office & factory",
+    "hoursLabel": "Working hours"
+  }
+}

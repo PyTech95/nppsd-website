@@ -1,0 +1,207 @@
+{
+  "seo": {
+    "title": "LIS-02 Portable LIBS Spectrometer — Specifications | NPPSD",
+    "description": "LIS-02 portable LIBS spectrometer: argon-free carbon in steel, 1064 nm DPSS laser, 50 µm spot, 1-second results, 1,200+ grades. Full specifications, LIBS vs XRF and delivery package.",
+    "image": ""
+  },
+  "productName": "LIS-02 Portable LIBS Spectrometer",
+  "productDescription": "Portable LIBS spectrometer with argon-free carbon detection, 2 kg, results in one second.",
+  "banner": {
+    "crumb": "LIS-02 spectrometer",
+    "title": "Portable LIBS spectrometer",
+    "titleBox": "LIS-02",
+    "text": "An industry-leading portable metal analyser providing precise carbon measurement in ferrous metals without argon gas — plus aluminium, titanium, nickel, zinc and copper bases.",
+    "video": "/assets/video/lis02-film.mp4",
+    "poster": "/assets/video/lis02-film-poster.jpg",
+    "image": ""
+  },
+  "overview": {
+    "badge": "Overview",
+    "title": "Where innovation",
+    "titleLight": "meets value",
+    "text": "The LIS-02 eliminates argon tanks, chemical consumables and heavy transport cases. Focused LIBS plasma ablation acts directly on carbon steels, stainless matrices and exotic aerospace alloys — with laboratory-grade verification on a 5\" touchscreen.",
+    "button1": "Request a quote",
+    "button2": "Download brochure",
+    "image": "/assets/v4/lis02-measure-photo.webp",
+    "imageAlt": "The LIS-02 touchscreen showing a real measurement"
+  },
+  "bases": {
+    "title": "Six",
+    "titleLight": "metal bases",
+    "text": "One instrument, factory-calibrated for every common alloy family.",
+    "items": [
+      {
+        "symbol": "Fe",
+        "name": "Ferrous"
+      },
+      {
+        "symbol": "Al",
+        "name": "Aluminium base"
+      },
+      {
+        "symbol": "Ti",
+        "name": "Titanium base"
+      },
+      {
+        "symbol": "Ni",
+        "name": "Nickel base"
+      },
+      {
+        "symbol": "Zn",
+        "name": "Zinc base"
+      },
+      {
+        "symbol": "Cu",
+        "name": "Copper base"
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "How LIBS works",
+    "title": "Three steps",
+    "titleLight": "to a certified result",
+    "steps": [
+      {
+        "title": "Focus",
+        "text": "A 50 µm LIBS spot is focused on the sample surface through the contact-interlocked nose."
+      },
+      {
+        "title": "Ablate",
+        "text": "A 1064 nm DPSS pulse ablates nanograms of material into a micro-plasma — in ambient air."
+      },
+      {
+        "title": "Analyse",
+        "text": "Emission lines (177–380 nm) are captured by the CCD and matched to 1,200+ grades in one second."
+      }
+    ]
+  },
+  "specs": {
+    "eyebrow": "Comprehensive instrument specifications",
+    "title": "LIS-02",
+    "titleLight": "engineering architecture",
+    "items": [
+      {
+        "label": "Radiation source",
+        "value": "Pulsed DPSS laser · 1064 nm",
+        "text": "Diode-pumped solid-state Nd:YAG emitter generating high peak-power plasma in ambient air."
+      },
+      {
+        "label": "Focal spot diameter",
+        "value": "50 µm pinpoint",
+        "text": "Near-zero surface marking; NDT-compliant profile without grinding."
+      },
+      {
+        "label": "Measurement duration",
+        "value": "1.0 second",
+        "text": "Instant multi-channel CCD detection for 20+ elements with immediate grade match."
+      },
+      {
+        "label": "Radiation safety",
+        "value": "Class 3B · contact interlock",
+        "text": "Hardware dual-contact interlock. Zero emission without tight sample contact."
+      },
+      {
+        "label": "Optical spectral window",
+        "value": "177 – 380 nm",
+        "text": "Deep-UV coverage permitting carbon (193 nm) acquisition without inert purge."
+      },
+      {
+        "label": "Operator interface",
+        "value": "5.0\" high-contrast touch",
+        "text": "Glove-compatible industrial IPS display with anti-glare polarisation."
+      },
+      {
+        "label": "Data export & sync",
+        "value": "Wi-Fi · Bluetooth · USB-C",
+        "text": "Instant PDF reports, enterprise cloud sync and wireless printer pairing."
+      },
+      {
+        "label": "Autonomy & power",
+        "value": "> 200 measurements / charge",
+        "text": "Hot-swappable Li-ion pack. Dual pack delivers 16+ continuous field hours."
+      },
+      {
+        "label": "Operating enclosure",
+        "value": "-15 °C to +55 °C · IP54",
+        "text": "Dust and splash-proof with carbon-fibre reinforced structural chassis."
+      }
+    ]
+  },
+  "elements": {
+    "eyebrow": "Detected elements",
+    "title": "20+ elements,",
+    "titleLight": "one pulse",
+    "text": "Including carbon — measured without argon purge.",
+    "list": "C Si Mn Cr Ni Fe Mg Al V Cu Zn Sn Mo Ti W Nb Pd Ag Cd Pt Au",
+    "highlight": "C"
+  },
+  "package": {
+    "eyebrow": "Turnkey industrial deployment",
+    "title": "Complete",
+    "titleLight": "delivery package",
+    "text": "Everything required for immediate on-site operation, in one rugged case.",
+    "items": [
+      {
+        "title": "LIS-02 LIBS unit",
+        "text": "Handheld analyser with 5\" touch panel and DPSS laser head"
+      },
+      {
+        "title": "Wireless thermal printer",
+        "text": "Instant adhesive report generation with QR & barcode"
+      },
+      {
+        "title": "Dual Li-ion batteries",
+        "text": "Hot-swappable rapid-charge modules with desktop cradle"
+      },
+      {
+        "title": "Rugged flight case",
+        "text": "IP67 airtight foam-lined transport protector"
+      },
+      {
+        "title": "Optic shield cover",
+        "text": "Anti-drop nose shroud and spare optical window"
+      },
+      {
+        "title": "Certified cal standard",
+        "text": "Traceable reference calibration sample disk"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently",
+    "titleLight": "asked questions",
+    "button": "Book a plant demo",
+    "items": [
+      {
+        "q": "Does the LIS-02 really measure carbon without argon?",
+        "a": "Yes. The deep-UV optical window (177–380 nm) and proprietary air-plasma baseline corrections allow the 193 nm carbon line to be acquired in ambient air — no purge gas, no cylinders."
+      },
+      {
+        "q": "Is surface preparation required?",
+        "a": "A light wipe is sufficient for most samples. The 50 µm LIBS spot ablates surface contamination in the first pulses before measurement."
+      },
+      {
+        "q": "How many alloys are in the grade library?",
+        "a": "Over 1,200 grades across ASTM, EN, GOST, JIS and DIN standards, editable on-device and via the LIS Connect app."
+      },
+      {
+        "q": "Which certifications does the LIS-02 hold?",
+        "a": "ISO 9001:2015 manufacturing, CE conformity, and Class 3B laser safety with hardware contact interlock."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Discuss the LIS-02",
+    "titleLight": "for your metal analysis",
+    "text": "Get a price for your plant, or see the LIS-02 on your own samples first.",
+    "b1": {
+      "label": "Request a quote",
+      "url": "/contact-us/"
+    },
+    "b2": {
+      "label": "Contact us",
+      "url": "/contact-us/"
+    }
+  }
+}

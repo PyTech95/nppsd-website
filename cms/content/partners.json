@@ -1,0 +1,178 @@
+{
+  "seo": {
+    "title": "Channel Partners — NPPSD LIS-02 Worldwide",
+    "description": "Find an NPPSD channel partner or service hub for the LIS-02 portable LIBS spectrometer in Europe, the Middle East, Asia-Pacific and Africa.",
+    "image": "/assets/v4/bn-partners.webp"
+  },
+  "banner": {
+    "crumb": "Channel partners",
+    "title": "Local experts,",
+    "titleBox": "worldwide",
+    "text": "We work with trusted partners around the world, combining NPPSD technology with local insight and fast support.",
+    "image": "/assets/v4/bn-partners.webp"
+  },
+  "head": {
+    "eyebrow": "Global channel partners",
+    "title": "Find a partner",
+    "titleLight": "near you",
+    "text": "Pick a region, or tap a pin on the map, to see who sells and services the LIS-02 there."
+  },
+  "regions": [
+    {
+      "key": "eu",
+      "label": "Europe"
+    },
+    {
+      "key": "me",
+      "label": "Middle East"
+    },
+    {
+      "key": "apac",
+      "label": "Asia-Pacific"
+    },
+    {
+      "key": "af",
+      "label": "Africa"
+    }
+  ],
+  "allLabel": "All regions",
+  "soonText": "Partner contact details will be published here shortly.",
+  "introLink": "Ask NPPSD for an introduction",
+  "partners": [
+    {
+      "region": "eu",
+      "flag": "/assets/flags/de.svg",
+      "country": "Germany / Austria",
+      "city": "Düsseldorf",
+      "lon": 6.78,
+      "lat": 51.23,
+      "kind": "Channel partner",
+      "name": "NPPSD partner for Germany & Austria",
+      "details": []
+    },
+    {
+      "region": "eu",
+      "flag": "/assets/flags/ru.svg",
+      "country": "Russia",
+      "city": "Moscow",
+      "lon": 37.62,
+      "lat": 55.75,
+      "kind": "Parent company & research",
+      "name": "NPPSD Russia",
+      "details": [
+        {
+          "label": "Role",
+          "value": "Research & development of the LIS technology",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "region": "me",
+      "flag": "/assets/flags/ae.svg",
+      "country": "United Arab Emirates",
+      "city": "Dubai · Abu Dhabi",
+      "lon": 55.27,
+      "lat": 25.2,
+      "kind": "Channel partner",
+      "name": "NPPSD partner for the UAE",
+      "details": []
+    },
+    {
+      "region": "me",
+      "flag": "/assets/flags/ir.svg",
+      "country": "Iran",
+      "city": "Tehran",
+      "lon": 51.39,
+      "lat": 35.69,
+      "kind": "Authorised channel partner",
+      "name": "Ayvar Engineering Group",
+      "details": [
+        {
+          "label": "Website",
+          "value": "www.ayaarco.com",
+          "link": "https://www.ayaarco.com"
+        },
+        {
+          "label": "Email",
+          "value": "info@ayaarco.com",
+          "link": "mailto:info@ayaarco.com"
+        },
+        {
+          "label": "Phone",
+          "value": "+98 912345650",
+          "link": "tel:+98912345650"
+        }
+      ]
+    },
+    {
+      "region": "apac",
+      "flag": "/assets/flags/in.svg",
+      "country": "India",
+      "city": "Noida",
+      "lon": 77.39,
+      "lat": 28.54,
+      "kind": "Headquarters & manufacturing",
+      "name": "NPP Strukturnaya Diagnostika Pvt. Ltd.",
+      "details": [
+        {
+          "label": "Address",
+          "value": "G-32, Block-G, Sector-3, Noida 201301",
+          "link": ""
+        },
+        {
+          "label": "Phone",
+          "value": "+91 9289924641",
+          "link": "tel:+919289924641"
+        },
+        {
+          "label": "Email",
+          "value": "sales@nppsd.co.in",
+          "link": "mailto:sales@nppsd.co.in"
+        }
+      ]
+    },
+    {
+      "region": "apac",
+      "flag": "/assets/flags/sg.svg",
+      "country": "Singapore",
+      "city": "Singapore",
+      "lon": 103.82,
+      "lat": 1.35,
+      "kind": "Service hub",
+      "name": "South-East Asia sales & service",
+      "details": []
+    },
+    {
+      "region": "af",
+      "flag": "/assets/flags/za.svg",
+      "country": "South Africa",
+      "city": "Johannesburg",
+      "lon": 28.05,
+      "lat": -26.2,
+      "kind": "Service hub",
+      "name": "Africa sales & service",
+      "details": []
+    }
+  ],
+  "join": {
+    "title": "Become a channel partner",
+    "label": "Your country",
+    "sub": "Open for partners",
+    "text": "Sell and service the LIS-02 in your region, with training, demo units and factory support from India.",
+    "link": "Apply by email"
+  },
+  "cta": {
+    "title": "Represent the LIS-02",
+    "titleLight": "in your country",
+    "text": "We are expanding our network across Europe, the Americas, Asia-Pacific and Africa.",
+    "b1": {
+      "label": "Apply as a partner",
+      "url": "mailto:sales@nppsd.co.in?subject=Channel%20partner%20application"
+    },
+    "b2": {
+      "label": "Contact us",
+      "url": "/contact-us/"
+    }
+  }
+}

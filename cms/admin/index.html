@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>NPPSD website editor</title>
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form class="login__card" id="loginForm">
+    <img src="/assets/nppsd-logo.png" alt="NPPSD" width="190" height="25">
+    <h1>Website editor</h1>
+    <p>Sign in to change text, photos, news, events and partners on the NPPSD website.</p>
+    <label for="pw">Password</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <button class="btn btn--pri" type="submit">Sign in</button>
+    <p class="login__err" id="loginErr" role="alert"></p>
+  </form>
+</div>
+
+<div id="app" class="app" hidden>
+  <header class="top">
+    <div class="top__brand"><img src="/assets/nppsd-logo.png" alt="NPPSD" width="140" height="18"><span>Website editor</span></div>
+    <div class="top__state" id="state" aria-live="polite"></div>
+    <div class="top__act">
+      <button class="btn" type="button" id="previewBtn" title="See this page with your changes, before publishing">Preview page</button>
+      <button class="btn btn--pri" type="button" id="publishBtn">Publish changes</button>
+      <a class="btn btn--ghost" id="liveLink" href="#" target="_blank" rel="noopener">Live site ↗</a>
+      <button class="btn btn--ghost" type="button" id="logoutBtn">Sign out</button>
+    </div>
+  </header>
+  <nav class="side" id="side" aria-label="Sections"></nav>
+  <main class="main" id="main" tabindex="-1"></main>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__head"><h2 id="modalTitle"></h2><button class="modal__x" type="button" id="modalClose" aria-label="Close">×</button></div>
+    <div class="modal__body" id="modalBody"></div>
+  </div>
+</div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script src="schema.js"></script>
+<script src="icons.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

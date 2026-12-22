@@ -1,0 +1,261 @@
+{
+  "seo": {
+    "title": "Events 2027 — Meet NPPSD and the LIS-02 at Trade Shows Worldwide",
+    "description": "Meet the LIS-02 portable LIBS spectrometer team at SteelFab, MRAI IMRC, GIFA + METEC, ADIPEC, Metal-Expo and more in 2027. Book a meeting or a live demo.",
+    "image": "/assets/video/hero-poster.jpg"
+  },
+  "banner": {
+    "crumb": "Events",
+    "title": "Meet the LIS-02",
+    "titleBox": "live, worldwide",
+    "text": "Trade shows and conferences where our team runs live LIBS demonstrations in 2027. Book a meeting and bring your own samples.",
+    "image": ""
+  },
+  "nextUpLabel": "Next up",
+  "calendar": {
+    "eyebrow": "Calendar",
+    "title": "2027",
+    "titleLight": "at a glance",
+    "text": "Eight shows across our six regions, from Jaipur to Düsseldorf. Stand numbers are added here as soon as they are confirmed."
+  },
+  "allLabel": "All",
+  "regions": [
+    {
+      "key": "in",
+      "label": "India"
+    },
+    {
+      "key": "me",
+      "label": "Middle East"
+    },
+    {
+      "key": "eu",
+      "label": "Europe"
+    },
+    {
+      "key": "ru",
+      "label": "Russia & CIS"
+    },
+    {
+      "key": "af",
+      "label": "Africa"
+    },
+    {
+      "key": "sea",
+      "label": "South-East Asia"
+    }
+  ],
+  "events": [
+    {
+      "slug": "steelfab-2027",
+      "name": "SteelFab 2027",
+      "start": "2027-01-11",
+      "end": "2027-01-14",
+      "when": "",
+      "utcOffset": "+04:00",
+      "city": "Sharjah",
+      "country": "UAE",
+      "flag": "/assets/flags/ae.svg",
+      "venue": "Expo Centre Sharjah",
+      "region": "me",
+      "tags": [
+        "Steel",
+        "Fabrication"
+      ],
+      "text": "The Middle East's largest metalworking and fabrication show. Argon-free carbon checks on structural steel, pipe and plate.",
+      "stand": "to be announced"
+    },
+    {
+      "slug": "imrc-2027",
+      "name": "MRAI IMRC 2027",
+      "start": "2027-01-18",
+      "end": "2027-01-20",
+      "when": "",
+      "utcOffset": "+05:30",
+      "city": "Jaipur",
+      "country": "India",
+      "flag": "/assets/flags/in.svg",
+      "venue": "Novotel Jaipur Convention Centre",
+      "region": "in",
+      "tags": [
+        "Recycling",
+        "Scrap"
+      ],
+      "text": "MRAI's International Material Recycling Conference. One-second grade sorting for stainless, alloy steel and aluminium scrap.",
+      "stand": "to be announced"
+    },
+    {
+      "slug": "india-steel-2027",
+      "name": "India Steel 2027",
+      "start": "",
+      "end": "",
+      "when": "2027 · dates TBA",
+      "utcOffset": "+05:30",
+      "city": "Mumbai",
+      "country": "India",
+      "flag": "/assets/flags/in.svg",
+      "venue": "Bombay Exhibition Centre",
+      "region": "in",
+      "tags": [
+        "Steel",
+        "Mills"
+      ],
+      "text": "The Ministry of Steel and FICCI flagship expo. Carbon and alloy verification for mills, service centres and buyers.",
+      "stand": "to be announced"
+    },
+    {
+      "slug": "metec-2027",
+      "name": "GIFA + METEC 2027",
+      "start": "2027-06-21",
+      "end": "2027-06-25",
+      "when": "",
+      "utcOffset": "+05:30",
+      "city": "Düsseldorf",
+      "country": "Germany",
+      "flag": "/assets/flags/de.svg",
+      "venue": "Messe Düsseldorf",
+      "region": "eu",
+      "tags": [
+        "Foundry",
+        "Metallurgy"
+      ],
+      "text": "The Bright World of Metals. Melt-shop and foundry QC: carbon in ferrous castings, billets and bars in one second.",
+      "stand": "to be announced"
+    },
+    {
+      "slug": "manufacturing-indaba-2027",
+      "name": "Manufacturing Indaba 2027",
+      "start": "2027-07-13",
+      "end": "2027-07-14",
+      "when": "",
+      "utcOffset": "+05:30",
+      "city": "Johannesburg",
+      "country": "South Africa",
+      "flag": "/assets/flags/za.svg",
+      "venue": "Sandton Convention Centre",
+      "region": "af",
+      "tags": [
+        "Manufacturing",
+        "Mining"
+      ],
+      "text": "Africa's leading manufacturing event. Incoming-material checks and PMI for plants across the region.",
+      "stand": "to be announced"
+    },
+    {
+      "slug": "itap-2027",
+      "name": "ITAP 2027",
+      "start": "2027-07-20",
+      "end": "2027-07-22",
+      "when": "",
+      "utcOffset": "+05:30",
+      "city": "Singapore",
+      "country": "Singapore",
+      "flag": "/assets/flags/sg.svg",
+      "venue": "Marina Bay Sands",
+      "region": "sea",
+      "tags": [
+        "Industry 4.0",
+        "Manufacturing"
+      ],
+      "text": "Industrial Transformation Asia-Pacific. Connected, paperless material verification for smart factories.",
+      "stand": "to be announced"
+    },
+    {
+      "slug": "adipec-2027",
+      "name": "ADIPEC 2027",
+      "start": "2027-11-01",
+      "end": "2027-11-04",
+      "when": "",
+      "utcOffset": "+05:30",
+      "city": "Abu Dhabi",
+      "country": "UAE",
+      "flag": "/assets/flags/ae.svg",
+      "venue": "ADNEC Centre Abu Dhabi",
+      "region": "me",
+      "tags": [
+        "Oil & gas",
+        "PMI"
+      ],
+      "text": "The world's largest energy exhibition. Positive Material Identification for refinery, pipeline and subsea assets.",
+      "stand": "to be announced"
+    },
+    {
+      "slug": "metal-expo-2027",
+      "name": "Metal-Expo 2027",
+      "start": "2027-11-09",
+      "end": "2027-11-12",
+      "when": "",
+      "utcOffset": "+05:30",
+      "city": "Moscow",
+      "country": "Russia",
+      "flag": "/assets/flags/ru.svg",
+      "venue": "VDNH, Moscow",
+      "region": "ru",
+      "tags": [
+        "Steel",
+        "Metallurgy"
+      ],
+      "text": "Russia's main metals fair. Meet our Moscow research team and CIS distribution partners.",
+      "stand": "to be announced"
+    }
+  ],
+  "expect": {
+    "eyebrow": "At our stand",
+    "title": "What to",
+    "titleLight": "expect",
+    "items": [
+      {
+        "title": "Live LIBS demos",
+        "text": "Watch the LIS-02 measure carbon in steel in one second, in open air, with no argon."
+      },
+      {
+        "title": "Test your own samples",
+        "text": "Bring a bar, pipe offcut or casting and see the full chemistry and grade on the spot."
+      },
+      {
+        "title": "Meet the engineers",
+        "text": "Talk to the applications team who build the grade libraries and calibrations."
+      },
+      {
+        "title": "Partner with us",
+        "text": "Distribution and service partnerships for new territories, discussed face to face."
+      }
+    ]
+  },
+  "past": {
+    "eyebrow": "Past shows",
+    "title": "Where we",
+    "titleLight": "have been",
+    "items": [
+      {
+        "name": "Schweissen & Schneiden 2025",
+        "place": "Essen, Germany",
+        "flag": "/assets/flags/de.svg",
+        "date": "Sept 2025",
+        "stand": "Hall 5, Stand C21",
+        "text": "Live weld-joint PMI demonstrations."
+      },
+      {
+        "name": "ADIPEC 2025",
+        "place": "Abu Dhabi, UAE",
+        "flag": "/assets/flags/ae.svg",
+        "date": "Nov 2025",
+        "stand": "Hall 8",
+        "text": "Positive Material Identification for refinery and subsea assets."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Can’t make it",
+    "titleLight": "to a show?",
+    "text": "We bring the LIS-02 to your plant, or run a live video demo on your own samples.",
+    "b1": {
+      "label": "Book a demo",
+      "url": "/contact-us/?event=demo"
+    },
+    "b2": {
+      "label": "Email our sales team",
+      "url": "mailto:sales@nppsd.co.in"
+    }
+  }
+}
